@@ -1,0 +1,249 @@
+#!/usr/bin/env python3
+"""v7A.2 read-only, conservative visible-tabletop free-area candidate inference.
+
+NO semantic table ID, verified object recognition, robot navigation/TF/arm safety.
+Only use with a stationary, floor-calibrated D455 and approved v7A.1 plane fit.
+"""
+from __future__ import annotations
+from dataclasses import dataclass
+import math
+import cv2
+import numpy as np
+from geometry_v7a import Intrinsics, analyze, optical_xyz, plane_axes
+
+SCHEMA="restaurant_v7a2_placement_diagnostic"
+
+
+@dataclass(frozen=True)
+class PlacementParams:
+    stride: int=4
+    grid_m: float=.020
+    plane_tolerance_m: float=.018
+    foreground_min_height_m: float=.027
+    foreground_max_height_m: float=.32
+    object_radius_m: float=.045
+    edge_margin_m: float=.055
+    obstacle_margin_m: float=.065
+    min_obstacle_samples: int=3
+    minimum_area_m2: float=.008
+    minimum_safe_component_area_m2: float=.004
+    max_surfaces: int=3
+
+    def validate(self):
+        if not (2<=self.stride<=10 and .01<=self.grid_m<=.04 and
+                .005<=self.plane_tolerance_m<=.03 and
+                .012<=self.foreground_min_height_m<self.foreground_max_height_m<=.6 and
+                .015<=self.object_radius_m<=.12 and
+                .02<=self.edge_margin_m<=.20 and
+                .02<=self.obstacle_margin_m<=.20 and
+                1<=self.min_obstacle_samples<=20 and 0<self.minimum_area_m2<=.1 and
+                0<self.minimum_safe_component_area_m2<=.1 and
+                1<=self.max_surfaces<=5):
+            raise ValueError('INVALID_PLACEMENT_PARAMETERS')
+        return self
+
+
+def _connected_near_point(mask, pix_xy, stride):
+    """Only use the visible plane component containing/nearest the v7A.1 candidate."""
+    n, labels, stats, _ = cv2.connectedComponentsWithStats(mask,8)
+    if n<=1:return np.zeros_like(mask)
+    cx,cy=int(pix_xy[0]//stride),int(pix_xy[1]//stride)
+    if 0<=cy<mask.shape[0] and 0<=cx<mask.shape[1] and labels[cy,cx]>0:
+        lid=int(labels[cy,cx])
+    else:
+        counts=[(int(stats[i,cv2.CC_STAT_AREA]),i) for i in range(1,n)]
+        lid=max(counts)[1]
+    return np.uint8(labels==lid)
+
+
+def _assess_surface(xyz,flat_idx,shape,k,surface,params):
+    """Extract observed tabletop patch and reject foreground+unknown footprint cells."""
+    output=dict(surface_id=surface['ephemeral_candidate_id'],
+                surface_height_m=surface['height_above_floor_m'],
+                base_plane_rms_m=surface['observed_plane_rms_m'],
+                observed_image_bbox_xyxy=surface['observed_image_bbox_xyxy'],
+                source_plane_point_camera_m=surface['point_camera_m'],
+                source_surface_normal_camera=surface['surface_normal_camera'],
+                status='NO_SAFE_CANDIDATE',reason='UNINITIALIZED',
+                candidate_point_camera_m=None,
+                table_boundary_verified=False,
+                object_identity_verified=False,
+                temporal_consistency_verified=False,
+                arm_reachable_verified=False,
+                placement_ready=False,nav_goal=None)
+    p=np.asarray(surface['point_camera_m'],np.float64)
+    n=np.asarray(surface['surface_normal_camera'],np.float64)
+    norm=np.linalg.norm(n)
+    if p.shape!=(3,) or n.shape!=(3,) or not np.isfinite(n).all() or norm<.9:
+        output['reason']='INVALID_PLANE';return output
+    n=n/norm
+    plane_height=(xyz-p)@n
+    v,u=np.unravel_index(flat_idx,shape)
+    px=u*params.stride;py=v*params.stride
+    x0,y0,x1,y1=surface['observed_image_bbox_xyxy']
+    imask=(px>=x0-params.stride)&(px<=x1+params.stride)&(py>=y0-params.stride)&(py<=y1+params.stride)
+    plane_mask=imask & (np.abs(plane_height)<=params.plane_tolerance_m)
+    if int(plane_mask.sum())<100:
+        output['reason']='INSUFFICIENT_OBSERVED_PLANE';return output
+    # Only connected observed plane pixels. Do not fill large missing regions.
+    binary=np.zeros(shape,np.uint8)
+    binary[v[plane_mask],u[plane_mask]]=1
+    binary=cv2.morphologyEx(binary,cv2.MORPH_CLOSE,np.ones((3,3),np.uint8))
+    cx=k.fx*p[0]/p[2]+k.cx if p[2]>.001 else -1
+    cy=k.fy*p[1]/p[2]+k.cy if p[2]>.001 else -1
+    comp=_connected_near_point(binary,(cx,cy),params.stride)
+    support_indices=np.flatnonzero(plane_mask & (comp[v,u]>0))
+    if len(support_indices)<100:
+        output['reason']='FRAGMENTED_OR_SMALL_PLANE';return output
+    axes=plane_axes(n)
+    basis=np.column_stack(axes)
+    support_uv=(xyz[support_indices]-p)@basis
+    lo=support_uv.min(axis=0)-params.grid_m
+    hi=support_uv.max(axis=0)+params.grid_m
+    span=hi-lo
+    if (min(span)<.23 or max(span)<.35 or not np.isfinite(span).all()):
+        output['reason']='SURFACE_TOO_SMALL';return output
+    nx,ny=np.ceil(span/params.grid_m).astype(int)+2
+    if nx>250 or ny>250:
+        output['reason']='GRID_TOO_LARGE';return output
+    def cells(uv):return np.floor((uv-lo)/params.grid_m).astype(int)+1
+    g=np.zeros((ny,nx),np.uint8)
+    sxy=cells(support_uv)
+    good=(sxy[:,0]>=1)&(sxy[:,0]<nx-1)&(sxy[:,1]>=1)&(sxy[:,1]<ny-1)
+    g[sxy[good,1],sxy[good,0]]=1
+    # Close ONLY a 1-cell sampling gap; do not extrapolate across large occlusion holes.
+    observed=cv2.morphologyEx(g,cv2.MORPH_CLOSE,np.ones((3,3),np.uint8))
+    available_area=float(np.count_nonzero(observed))*params.grid_m**2
+    output['observed_patch_area_m2']=round(available_area,4)
+    if available_area<params.minimum_area_m2:
+        output['reason']='INSUFFICIENT_VISIBLE_SUPPORT';return output
+
+    # Positive signed distance = foreground above support. Do not classify object type.
+    obs_mask=imask & (plane_height>=params.foreground_min_height_m) & \
+             (plane_height<=params.foreground_max_height_m)
+    ob_uv=(xyz[obs_mask]-p)@basis
+    xy=cells(ob_uv)
+    occupied=np.zeros_like(g)
+    valid=(xy[:,0]>=1)&(xy[:,0]<nx-1)&(xy[:,1]>=1)&(xy[:,1]<ny-1)
+    xy=xy[valid]
+    if len(xy):
+        ids=xy[:,1]*nx+xy[:,0]
+        counts=np.bincount(ids,minlength=nx*ny).reshape(ny,nx)
+        occupied=(counts>0).astype(np.uint8)
+        # Suppress scattered isolated depth outliers, NOT coherent bottle-sized clusters.
+        label_count, label_map, label_stats, _ = cv2.connectedComponentsWithStats(occupied, 8)
+        occupied[:]=0
+        for label_id in range(1,label_count):
+            if int(label_stats[label_id,cv2.CC_STAT_AREA])>=params.min_obstacle_samples:
+                occupied[label_map==label_id]=1
+        # Require obstacle projection to land on visible support or within one-cell margin;
+        # far-away background geometries are not treated as tabletop objects.
+        near_support=cv2.dilate(observed,np.ones((3,3),np.uint8))
+        occupied &= near_support
+    output['foreground_obstacle_cells']=int(occupied.sum())
+    output['foreground_obstacle_samples']=int(obs_mask.sum())
+    output['object_detection_method']='GEOMETRIC_DEPTH_DISCONTINUITY_NOT_SEMANTIC_OBJECT_DETECTION'
+    output['depth_unknown_as_free']=False
+
+    edge_distance=cv2.distanceTransform(observed,cv2.DIST_L2,5)*params.grid_m
+    # Distance from occupied cells; treat boundary outside observed grid as unusable via edge.
+    if np.any(occupied):
+        obstacle_distance=cv2.distanceTransform(1-occupied,cv2.DIST_L2,5)*params.grid_m
+    else:
+        obstacle_distance=np.full_like(edge_distance,100.,dtype=np.float32)
+    edge_required=params.object_radius_m+params.edge_margin_m
+    obstacle_required=params.object_radius_m+params.obstacle_margin_m
+    safe=(observed>0)&(edge_distance>=edge_required)&(obstacle_distance>=obstacle_required)
+    output['required_edge_clearance_m']=round(edge_required,3)
+    output['required_obstacle_clearance_m']=round(obstacle_required,3)
+    output['safe_candidate_area_m2']=round(float(np.count_nonzero(safe))*params.grid_m**2,4)
+    output['maximum_observed_edge_clearance_m']=round(float(np.max(edge_distance)),3)
+    output['unknown_regions_not_recovered']=True
+    output['grid_resolution_m']=params.grid_m
+    if not safe.any():
+        output['reason']='NO_FREE_REGION_WITH_REQUIRED_CLEARANCE';return output
+
+    # Choose center of largest conservative safe component, preferring interior robustness.
+    components=cv2.connectedComponentsWithStats(safe.astype(np.uint8),8)
+    nc,lab,stat,_=components
+    best=None;best_score=-1
+    for lid in range(1,nc):
+        if int(stat[lid,cv2.CC_STAT_AREA])*params.grid_m**2<params.minimum_safe_component_area_m2:
+            continue
+        region=lab==lid
+        if not region.any():continue
+        min_dist=np.minimum(edge_distance,obstacle_distance)
+        value=np.where(region,min_dist,0.)
+        iy,ix=np.unravel_index(int(np.argmax(value)),value.shape)
+        score=float(value[iy,ix]) + .0001*float(stat[lid,cv2.CC_STAT_AREA])
+        if score>best_score:best_score=score;best=(ix,iy)
+    if best is None:
+        output['reason']='NO_FREE_REGION_OF_MEANINGFUL_SIZE';return output
+    ix,iy=best
+    uv=lo+(np.array([ix,iy],dtype=float)-1+.5)*params.grid_m
+    point=p+uv[0]*axes[0]+uv[1]*axes[1]
+    point=point-n*float((point-p)@n)
+    output['candidate_point_camera_m']=[round(float(q),4) for q in point]
+    output['candidate_pixel_xy']=[int(round(k.fx*point[0]/point[2]+k.cx)),
+                                   int(round(k.fy*point[1]/point[2]+k.cy))] if point[2]>.05 else None
+    output['candidate_edge_clearance_m']=round(float(edge_distance[iy,ix]),3)
+    output['candidate_obstacle_clearance_m']=(None if not np.any(occupied) else round(float(obstacle_distance[iy,ix]),3))
+    output['status']='FREE_PATCH_CANDIDATE_UNVERIFIED'
+    output['reason']='GEOMETRY_ONLY_NO_ARM_CHECK'
+    output['confidence_note']='Visibility and geometric clearance only; transparent objects, camera motion and arm reach are unverified.'
+    return output
+
+
+def analyze_placement(depth_m, k:Intrinsics, floor_ref:dict, *, params=None, height_min=.58,height_max=1.15):
+    params=(params or PlacementParams()).validate()
+    # Preserve vetted v7A.1 floor & support-surface safety gates.
+    base=analyze(depth_m,k,floor_ref,stride=params.stride,
+                 min_height_m=height_min,max_height_m=height_max,
+                 min_clearance_m=.105)
+    out=dict(schema=SCHEMA,source_geometry_schema=base['schema'],
+             status='NO_SAFE_CANDIDATE',reason=base['reason'],
+             floor_reference_confirmed=base['visible_floor_confirmed'],
+             geometric_surface_count=len(base['surface_candidates']),
+             surface_assessments=[],primary_candidate=None,
+             automatic_table_recognition=False,table_verified=False,
+             object_identity_verified=False,placement_ready=False,
+             navigation_ready=False,arm_safe=False,nav_goal=None,map_pose=None,
+             frame_id=k.frame_id,camera_frame_only=True,
+             stationary_camera_required=True,
+             geometry_debug=base.get('geometry_debug',{}))
+    if not base['surface_candidates']:
+        return out
+    xyz,idx,shape=optical_xyz(depth_m,k,stride=params.stride)
+    for c in base['surface_candidates'][:params.max_surfaces]:
+        assessment=_assess_surface(xyz,idx,shape,k,c,params)
+        out['surface_assessments'].append(assessment)
+    good=[a for a in out['surface_assessments'] if a['status']=='FREE_PATCH_CANDIDATE_UNVERIFIED']
+    # Select first viable surface from base's area-dominant ranking; still not semantic table ID.
+    if good:
+        out['primary_candidate']=good[0]
+        out['status']='FREE_PATCH_CANDIDATE_UNVERIFIED'
+        out['reason']='SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE'
+    else:
+        out['reason']='ALL_SURFACES_FAIL_PLACEMENT_CLEARANCE'
+    return out
+
+
+class CandidateTemporalGate:
+    def __init__(self,required_frames=4,max_jump_m=.09):
+        self.required_frames=int(required_frames)
+        self.max_jump_m=float(max_jump_m)
+        self._last=None;self._count=0;self._frame_id=None
+
+    def update(self,result):
+        p=result.get('primary_candidate')
+        if not p or p.get('candidate_point_camera_m') is None:
+            self._last=None;self._count=0;self._frame_id=None
+            return False
+        pt=np.asarray(p['candidate_point_camera_m'],float)
+        tag=(result.get('frame_id'),round(float(p['surface_height_m']),1))
+        if self._last is not None and self._frame_id==tag and np.linalg.norm(pt-self._last)<=self.max_jump_m:
+            self._count+=1
+        else:
+            self._count=1
+        self._last=pt;self._frame_id=tag
+        return self._count>=self.required_frames

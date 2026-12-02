@@ -1,0 +1,38 @@
+[
+  {
+    "call_id": "call_0001",
+    "tracklet_at_detection": 1,
+    "created_at_s": 12193.685229515,
+    "frame_id": "camera_color_optical_frame",
+    "bbox_xyxy": [
+      503.3503723144531,
+      193.65277099609375,
+      683.91162109375,
+      563.2947387695312
+    ],
+    "event_type": "WAVING_CANDIDATE",
+    "snapshot_path": "/home/hao/Desktop/restaurant/vision_pose_v31/results/wave_live_01/snapshots/event_0002_WAVING_CANDIDATE_t1.jpg",
+    "acknowledged": false,
+    "acknowledged_at_s": null,
+    "navigation_ready": false,
+    "identity_verified": false
+  },
+  {
+    "call_id": "call_0002",
+    "tracklet_at_detection": 4,
+    "created_at_s": 12205.097984842,
+    "frame_id": "camera_color_optical_frame",
+    "bbox_xyxy": [
+      568.0087890625,
+      160.02191162109375,
+      723.39990234375,
+      635.5927734375
+    ],
+    "event_type": "WAVING_CANDIDATE",
+    "snapshot_path": "/home/hao/Desktop/restaurant/vision_pose_v31/results/wave_live_01/snapshots/event_0004_WAVING_CANDIDATE_t4.jpg",
+    "acknowledged": false,
+    "acknowledged_at_s": null,
+    "navigation_ready": false,
+    "identity_verified": false
+  }
+]

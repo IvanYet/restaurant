@@ -1,0 +1,23 @@
+{
+  "schema": "restaurant_v7a_floor_reference",
+  "camera": {
+    "width": 640,
+    "height": 480,
+    "fx": 386.2225341796875,
+    "fy": 385.6445617675781,
+    "cx": 319.9427490234375,
+    "cy": 245.24534606933594,
+    "frame_id": "camera_color_optical_frame"
+  },
+  "camera_height_measured_m": 1.1,
+  "normal_camera": [
+    0.02974669816237667,
+    -0.9272922111807156,
+    -0.3731545109361747
+  ],
+  "offset_m": 1.0148891486956177,
+  "frames_used": 8,
+  "camera_stationary_required": true,
+  "not_valid_after_camera_motion": true,
+  "floor_reference_semantics": "operator-measured camera height and visible floor; camera motion invalidates"
+}

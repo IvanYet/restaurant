@@ -1,0 +1,35 @@
+{
+  "schema": "restaurant_v3_depth_summary",
+  "rgb_topic": "/camera/camera/color/image_raw",
+  "aligned_depth_topic": "/camera/camera/aligned_depth_to_color/image_raw",
+  "aligned_info_topic": "/camera/camera/aligned_depth_to_color/camera_info",
+  "output_topic": "/restaurant/customer_depth_observations",
+  "scale_16uc1_m_per_raw_unit": 0.001,
+  "max_depth_gap_ms": 15.0,
+  "stats": {
+    "rgb_received": 2155,
+    "aligned_depth_received": 2491,
+    "aligned_camera_info_received": 3555,
+    "latest_rgb_replaced": 525,
+    "pose_frame_rejected": 25,
+    "rgb_depth_pairs_accepted": 1241,
+    "xyz_valid_observations": 350,
+    "processed_rgb_frames": 1605,
+    "xyz_invalid_observations": 269
+  },
+  "pair_rejection_reasons": {
+    "DEPTH_TIMESTAMP_MISMATCH": 364
+  },
+  "xyz_rejection_reasons": {
+    "DEPTH_TIMESTAMP_MISMATCH": 160,
+    "SHOULDERS_NOT_CONFIDENT": 36,
+    "INSUFFICIENT_VALID_TORSO_DEPTH": 59,
+    "SHOULDERS_TOO_CLOSE": 14
+  },
+  "median_pair_stamp_gap_ms": 0.0,
+  "max_pair_stamp_gap_ms": 0.0,
+  "camera_frame_only": true,
+  "identity_verified": false,
+  "navigation_ready": false,
+  "not_a_robot_target": "Visible upper torso surface only; no map TF, no table ID, no approach pose."
+}

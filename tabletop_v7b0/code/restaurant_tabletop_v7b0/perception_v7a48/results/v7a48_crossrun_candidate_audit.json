@@ -1,0 +1,498 @@
+{
+  "schema": "v7a48_two_empty_run_candidate_audit",
+  "source": "actual_v7a47_empty_and_restored_saved_rgb_depth_samples",
+  "selection_min_fraction_per_run": 0.95,
+  "selection_min_distance_m": 0.12,
+  "sampled_points": 15,
+  "qualified_points": 3,
+  "recommended": {
+    "pixel_xy": [
+      188,
+      200
+    ],
+    "point_camera_m": [
+      -0.31597,
+      -0.10851,
+      0.92489
+    ],
+    "min_separation_m": 0.147,
+    "sample_counts": {
+      "empty": 10,
+      "restored": 10
+    },
+    "accepted_counts": {
+      "empty": 10,
+      "restored": 10
+    },
+    "acceptance_fractions": {
+      "empty": 1.0,
+      "restored": 1.0
+    },
+    "rejection_reasons": {
+      "empty": [],
+      "restored": []
+    }
+  },
+  "all_results": [
+    {
+      "pixel_xy": [
+        168,
+        200
+      ],
+      "point_camera_m": [
+        -0.36169,
+        -0.10787,
+        0.91939
+      ],
+      "min_separation_m": 0.1809,
+      "sample_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "accepted_counts": {
+        "empty": 0,
+        "restored": 0
+      },
+      "acceptance_fractions": {
+        "empty": 0.0,
+        "restored": 0.0
+      },
+      "rejection_reasons": {
+        "empty": [
+          "PROBE_FAILS_CURRENT_CLEARANCE"
+        ],
+        "restored": [
+          "PROBE_FAILS_CURRENT_CLEARANCE"
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        168,
+        210
+      ],
+      "point_camera_m": [
+        -0.33311,
+        -0.07739,
+        0.84674
+      ],
+      "min_separation_m": 0.1275,
+      "sample_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "accepted_counts": {
+        "empty": 0,
+        "restored": 0
+      },
+      "acceptance_fractions": {
+        "empty": 0.0,
+        "restored": 0.0
+      },
+      "rejection_reasons": {
+        "empty": [
+          "PROBE_FAILS_CURRENT_CLEARANCE"
+        ],
+        "restored": [
+          "PROBE_FAILS_CURRENT_CLEARANCE"
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        178,
+        200
+      ],
+      "point_camera_m": [
+        -0.3389,
+        -0.10819,
+        0.92213
+      ],
+      "min_separation_m": 0.1632,
+      "sample_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "accepted_counts": {
+        "empty": 1,
+        "restored": 2
+      },
+      "acceptance_fractions": {
+        "empty": 0.1,
+        "restored": 0.2
+      },
+      "rejection_reasons": {
+        "empty": [
+          "PROBE_FAILS_CURRENT_CLEARANCE"
+        ],
+        "restored": [
+          "PROBE_FAILS_CURRENT_CLEARANCE"
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        178,
+        210
+      ],
+      "point_camera_m": [
+        -0.31205,
+        -0.0776,
+        0.84907
+      ],
+      "min_separation_m": 0.1069,
+      "sample_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "accepted_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "acceptance_fractions": {
+        "empty": 1.0,
+        "restored": 1.0
+      },
+      "rejection_reasons": {
+        "empty": [],
+        "restored": []
+      }
+    },
+    {
+      "pixel_xy": [
+        188,
+        200
+      ],
+      "point_camera_m": [
+        -0.31597,
+        -0.10851,
+        0.92489
+      ],
+      "min_separation_m": 0.147,
+      "sample_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "accepted_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "acceptance_fractions": {
+        "empty": 1.0,
+        "restored": 1.0
+      },
+      "rejection_reasons": {
+        "empty": [],
+        "restored": []
+      }
+    },
+    {
+      "pixel_xy": [
+        188,
+        210
+      ],
+      "point_camera_m": [
+        -0.29086,
+        -0.07781,
+        0.85141
+      ],
+      "min_separation_m": 0.0865,
+      "sample_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "accepted_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "acceptance_fractions": {
+        "empty": 1.0,
+        "restored": 1.0
+      },
+      "rejection_reasons": {
+        "empty": [],
+        "restored": []
+      }
+    },
+    {
+      "pixel_xy": [
+        198,
+        200
+      ],
+      "point_camera_m": [
+        -0.2929,
+        -0.10884,
+        0.92767
+      ],
+      "min_separation_m": 0.1327,
+      "sample_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "accepted_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "acceptance_fractions": {
+        "empty": 1.0,
+        "restored": 1.0
+      },
+      "rejection_reasons": {
+        "empty": [],
+        "restored": []
+      }
+    },
+    {
+      "pixel_xy": [
+        198,
+        210
+      ],
+      "point_camera_m": [
+        -0.26956,
+        -0.07803,
+        0.85377
+      ],
+      "min_separation_m": 0.0665,
+      "sample_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "accepted_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "acceptance_fractions": {
+        "empty": 1.0,
+        "restored": 1.0
+      },
+      "rejection_reasons": {
+        "empty": [],
+        "restored": []
+      }
+    },
+    {
+      "pixel_xy": [
+        208,
+        200
+      ],
+      "point_camera_m": [
+        -0.26969,
+        -0.10917,
+        0.93047
+      ],
+      "min_separation_m": 0.1212,
+      "sample_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "accepted_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "acceptance_fractions": {
+        "empty": 1.0,
+        "restored": 1.0
+      },
+      "rejection_reasons": {
+        "empty": [],
+        "restored": []
+      }
+    },
+    {
+      "pixel_xy": [
+        208,
+        210
+      ],
+      "point_camera_m": [
+        -0.24814,
+        -0.07825,
+        0.85614
+      ],
+      "min_separation_m": 0.0476,
+      "sample_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "accepted_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "acceptance_fractions": {
+        "empty": 1.0,
+        "restored": 1.0
+      },
+      "rejection_reasons": {
+        "empty": [],
+        "restored": []
+      }
+    },
+    {
+      "pixel_xy": [
+        228,
+        200
+      ],
+      "point_camera_m": [
+        -0.22285,
+        -0.10983,
+        0.93611
+      ],
+      "min_separation_m": 0.11,
+      "sample_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "accepted_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "acceptance_fractions": {
+        "empty": 1.0,
+        "restored": 1.0
+      },
+      "rejection_reasons": {
+        "empty": [],
+        "restored": []
+      }
+    },
+    {
+      "pixel_xy": [
+        248,
+        200
+      ],
+      "point_camera_m": [
+        -0.17544,
+        -0.1105,
+        0.94183
+      ],
+      "min_separation_m": 0.1185,
+      "sample_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "accepted_counts": {
+        "empty": 7,
+        "restored": 8
+      },
+      "acceptance_fractions": {
+        "empty": 0.7,
+        "restored": 0.8
+      },
+      "rejection_reasons": {
+        "empty": [
+          "PROBE_FAILS_CURRENT_CLEARANCE"
+        ],
+        "restored": [
+          "PROBE_FAILS_CURRENT_CLEARANCE"
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        308,
+        200
+      ],
+      "point_camera_m": [
+        -0.02967,
+        -0.11256,
+        0.95939
+      ],
+      "min_separation_m": 0.1485,
+      "sample_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "accepted_counts": {
+        "empty": 0,
+        "restored": 0
+      },
+      "acceptance_fractions": {
+        "empty": 0.0,
+        "restored": 0.0
+      },
+      "rejection_reasons": {
+        "empty": [
+          "PROBE_FAILS_CURRENT_CLEARANCE",
+          "PROBE_NOT_ON_CURRENT_OBSERVED_SUPPORT"
+        ],
+        "restored": [
+          "PROBE_FAILS_CURRENT_CLEARANCE",
+          "PROBE_NOT_ON_CURRENT_OBSERVED_SUPPORT"
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        348,
+        200
+      ],
+      "point_camera_m": [
+        0.07057,
+        -0.11398,
+        0.97147
+      ],
+      "min_separation_m": 0.227,
+      "sample_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "accepted_counts": {
+        "empty": 1,
+        "restored": 0
+      },
+      "acceptance_fractions": {
+        "empty": 0.1,
+        "restored": 0.0
+      },
+      "rejection_reasons": {
+        "empty": [
+          "PROBE_FAILS_CURRENT_CLEARANCE",
+          "PROBE_NOT_ON_CURRENT_OBSERVED_SUPPORT"
+        ],
+        "restored": [
+          "PROBE_FAILS_CURRENT_CLEARANCE",
+          "PROBE_NOT_ON_CURRENT_OBSERVED_SUPPORT"
+        ]
+      }
+    },
+    {
+      "pixel_xy": [
+        348,
+        210
+      ],
+      "point_camera_m": [
+        0.06471,
+        -0.08141,
+        0.89072
+      ],
+      "min_separation_m": 0.1827,
+      "sample_counts": {
+        "empty": 10,
+        "restored": 10
+      },
+      "accepted_counts": {
+        "empty": 7,
+        "restored": 9
+      },
+      "acceptance_fractions": {
+        "empty": 0.7,
+        "restored": 0.9
+      },
+      "rejection_reasons": {
+        "empty": [
+          "PROBE_FAILS_CURRENT_CLEARANCE"
+        ],
+        "restored": [
+          "PROBE_FAILS_CURRENT_CLEARANCE"
+        ]
+      }
+    }
+  ],
+  "fixed_camera_only": true,
+  "operator_must_confirm_actual_table_point": true,
+  "uncertainty": "Replay of 20 frames from two recordings, NOT 100% general safety",
+  "algorithm_modified": false,
+  "camera_frame_only": true,
+  "arm_safe": false,
+  "placement_ready": false,
+  "automatic_table_recognition": false
+}

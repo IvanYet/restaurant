@@ -1,0 +1,197 @@
+{
+  "schema": "restaurant_v4a_table_summary",
+  "mode": "pretrained_yolo_dining_table",
+  "model": "../models/yolo11s.pt",
+  "input_topics": [
+    "/camera/camera/color/image_raw",
+    "/camera/camera/aligned_depth_to_color/image_raw",
+    "/camera/camera/aligned_depth_to_color/camera_info"
+  ],
+  "output_topic": "/restaurant/table_candidate_diagnostics",
+  "max_rate_hz": 10.0,
+  "stats": {
+    "camera_info_received": 1759,
+    "rgb_received": 1013,
+    "depth_received": 1579,
+    "latest_rgb_replaced": 120,
+    "stale_after_inference": 1,
+    "depth_wait_attempts": 36,
+    "depth_wait_unresolved": 34,
+    "frames_processed": 392,
+    "table_rois_detected": 1503,
+    "preview_snapshots_saved": 6,
+    "paired_rgbd": 358,
+    "rate_limited": 500,
+    "depth_wait_rescues": 2,
+    "horizontal_plane_hypotheses": 646
+  },
+  "reasons": {
+    "DEPTH_TIMESTAMP_MISMATCH": 147,
+    "INSUFFICIENT_HORIZONTAL_SUPPORT": 396,
+    "INSUFFICIENT_DEPTH_POINTS": 336,
+    "REFIT_NOT_APPROX_HORIZONTAL": 6,
+    "REFIT_SUPPORT_LOST": 6
+  },
+  "mean_model_ms": 25.66,
+  "p95_model_ms": 40.22,
+  "last_observation": {
+    "schema": "restaurant_v4a_table_audit",
+    "capture_stamp_s": 1795944031.862926,
+    "elapsed_s": 57.703,
+    "frame_id": "camera_color_optical_frame",
+    "rgb_depth_pair_valid": true,
+    "depth_pair_reason": "OK",
+    "candidates": [
+      {
+        "bbox_xyxy": [
+          41.9,
+          270.1,
+          243.4,
+          423.6
+        ],
+        "roi_source": "PRETRAINED_DINING_TABLE_DETECTION",
+        "table_verified": false,
+        "navigation_ready": false,
+        "placement_ready": false,
+        "plane_valid": true,
+        "reason": "HORIZONTAL_PLANE_HYPOTHESIS_ONLY",
+        "plane_xyz_camera_m": [
+          -1.8414,
+          1.0359,
+          2.932
+        ],
+        "normal_camera": [
+          -0.0463,
+          -0.9989,
+          0.0114
+        ],
+        "inliers": 108,
+        "sampled_points": 461,
+        "inlier_fraction": 0.2343,
+        "extent_x_m": 1.688,
+        "extent_z_m": 1.768,
+        "identity_verified": false,
+        "model_confidence": 0.7563
+      },
+      {
+        "bbox_xyxy": [
+          257.2,
+          260.4,
+          399.8,
+          366.7
+        ],
+        "roi_source": "PRETRAINED_DINING_TABLE_DETECTION",
+        "table_verified": false,
+        "navigation_ready": false,
+        "placement_ready": false,
+        "plane_valid": false,
+        "reason": "INSUFFICIENT_HORIZONTAL_SUPPORT",
+        "plane_xyz_camera_m": null,
+        "normal_camera": null,
+        "inliers": 38,
+        "sampled_points": 239,
+        "inlier_fraction": 0.159,
+        "extent_x_m": null,
+        "extent_z_m": null,
+        "identity_verified": false,
+        "model_confidence": 0.6091
+      },
+      {
+        "bbox_xyxy": [
+          429.5,
+          306.6,
+          639.4,
+          359.9
+        ],
+        "roi_source": "PRETRAINED_DINING_TABLE_DETECTION",
+        "table_verified": false,
+        "navigation_ready": false,
+        "placement_ready": false,
+        "plane_valid": true,
+        "reason": "HORIZONTAL_PLANE_HYPOTHESIS_ONLY",
+        "plane_xyz_camera_m": [
+          0.9755,
+          0.3205,
+          1.863
+        ],
+        "normal_camera": [
+          -0.0477,
+          -0.9958,
+          0.0779
+        ],
+        "inliers": 57,
+        "sampled_points": 70,
+        "inlier_fraction": 0.8143,
+        "extent_x_m": 0.832,
+        "extent_z_m": 0.914,
+        "identity_verified": false,
+        "model_confidence": 0.4706
+      },
+      {
+        "bbox_xyxy": [
+          399.0,
+          254.0,
+          475.6,
+          294.6
+        ],
+        "roi_source": "PRETRAINED_DINING_TABLE_DETECTION",
+        "table_verified": false,
+        "navigation_ready": false,
+        "placement_ready": false,
+        "plane_valid": false,
+        "reason": "INSUFFICIENT_DEPTH_POINTS",
+        "plane_xyz_camera_m": null,
+        "normal_camera": null,
+        "inliers": 0,
+        "sampled_points": 0,
+        "inlier_fraction": 0.0,
+        "extent_x_m": null,
+        "extent_z_m": null,
+        "identity_verified": false,
+        "model_confidence": 0.3715
+      },
+      {
+        "bbox_xyxy": [
+          428.5,
+          307.3,
+          639.8,
+          477.2
+        ],
+        "roi_source": "PRETRAINED_DINING_TABLE_DETECTION",
+        "table_verified": false,
+        "navigation_ready": false,
+        "placement_ready": false,
+        "plane_valid": true,
+        "reason": "HORIZONTAL_PLANE_HYPOTHESIS_ONLY",
+        "plane_xyz_camera_m": [
+          0.8616,
+          1.0079,
+          2.2435
+        ],
+        "normal_camera": [
+          -0.0415,
+          -0.9987,
+          0.0302
+        ],
+        "inliers": 164,
+        "sampled_points": 455,
+        "inlier_fraction": 0.3604,
+        "extent_x_m": 0.471,
+        "extent_z_m": 1.237,
+        "identity_verified": false,
+        "model_confidence": 0.3432
+      }
+    ],
+    "camera_frame_only": true,
+    "table_verified": false,
+    "navigation_ready": false,
+    "placement_ready": false
+  },
+  "selected_roi_rgb_pixels": null,
+  "selected_roi_frame_size": null,
+  "horizontal_plane_is_not_verified_table": true,
+  "camera_frame_only": true,
+  "table_verified": false,
+  "navigation_ready": false,
+  "placement_ready": false
+}

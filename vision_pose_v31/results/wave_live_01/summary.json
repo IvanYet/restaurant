@@ -1,0 +1,31 @@
+{
+  "schema": "restaurant_vision_v2_summary",
+  "model": "/home/hao/Desktop/restaurant/models/yolo11n-pose.pt",
+  "frames_processed": 1605,
+  "events": 4,
+  "raised_hand_candidates": 2,
+  "waving_candidates": 2,
+  "pending_calls": 2,
+  "ambiguous_associations": 3,
+  "frames_with_ambiguity": 3,
+  "review_required": 0,
+  "stationary_camera_review_mode": true,
+  "mean_inference_ms": 107.9,
+  "p95_inference_ms": 182.6,
+  "max_inference_ms": 3603.3,
+  "counters": {
+    "stale_after_inference": 21,
+    "resets_stale": 25,
+    "processed": 1605,
+    "RAISED_HAND_CANDIDATE": 2,
+    "WAVING_CANDIDATE": 2,
+    "new_pending_calls": 2,
+    "stale_before_inference": 4
+  },
+  "disclaimer": "No verified customer identity, XYZ, navigation or robot motion.",
+  "ros_read_only": true,
+  "rgb_topic": "/camera/camera/color/image_raw",
+  "aligned_depth_topic": "/camera/camera/aligned_depth_to_color/image_raw",
+  "info_topic": "/camera/camera/aligned_depth_to_color/camera_info",
+  "depth_diagnostic_topic": "/restaurant/customer_depth_observations"
+}

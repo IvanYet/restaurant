@@ -1,0 +1,81 @@
+{
+  "schema": "v7a46_alternate_empty_reference_audit",
+  "samples": 10,
+  "probe_accepted": 10,
+  "probe_fraction": 1.0,
+  "passes_90pct_empty_replay": true,
+  "not_arm_safe": true,
+  "not_live_validation": true,
+  "rows": [
+    {
+      "sample": "depth_00001.npz",
+      "anchor_match": "MATCHED",
+      "evaluated": true,
+      "eligible": true,
+      "reason": "PROBE_PASSES_CURRENT_GEOMETRY_ONLY"
+    },
+    {
+      "sample": "depth_00002.npz",
+      "anchor_match": "MATCHED",
+      "evaluated": true,
+      "eligible": true,
+      "reason": "PROBE_PASSES_CURRENT_GEOMETRY_ONLY"
+    },
+    {
+      "sample": "depth_00003.npz",
+      "anchor_match": "MATCHED",
+      "evaluated": true,
+      "eligible": true,
+      "reason": "PROBE_PASSES_CURRENT_GEOMETRY_ONLY"
+    },
+    {
+      "sample": "depth_00004.npz",
+      "anchor_match": "MATCHED",
+      "evaluated": true,
+      "eligible": true,
+      "reason": "PROBE_PASSES_CURRENT_GEOMETRY_ONLY"
+    },
+    {
+      "sample": "depth_00005.npz",
+      "anchor_match": "MATCHED",
+      "evaluated": true,
+      "eligible": true,
+      "reason": "PROBE_PASSES_CURRENT_GEOMETRY_ONLY"
+    },
+    {
+      "sample": "depth_00006.npz",
+      "anchor_match": "MATCHED",
+      "evaluated": true,
+      "eligible": true,
+      "reason": "PROBE_PASSES_CURRENT_GEOMETRY_ONLY"
+    },
+    {
+      "sample": "depth_00007.npz",
+      "anchor_match": "MATCHED",
+      "evaluated": true,
+      "eligible": true,
+      "reason": "PROBE_PASSES_CURRENT_GEOMETRY_ONLY"
+    },
+    {
+      "sample": "depth_00008.npz",
+      "anchor_match": "MATCHED",
+      "evaluated": true,
+      "eligible": true,
+      "reason": "PROBE_PASSES_CURRENT_GEOMETRY_ONLY"
+    },
+    {
+      "sample": "depth_00009.npz",
+      "anchor_match": "MATCHED",
+      "evaluated": true,
+      "eligible": true,
+      "reason": "PROBE_PASSES_CURRENT_GEOMETRY_ONLY"
+    },
+    {
+      "sample": "depth_00010.npz",
+      "anchor_match": "MATCHED",
+      "evaluated": true,
+      "eligible": true,
+      "reason": "PROBE_PASSES_CURRENT_GEOMETRY_ONLY"
+    }
+  ]
+}

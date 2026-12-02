@@ -1,0 +1,8 @@
+{
+  "operator_verified": false,
+  "camera_frame_id": "camera_color_optical_frame",
+  "robot_base_frame_id": null,
+  "mounting_configuration_id": null,
+  "measurement_method": null,
+  "T_robot_base_from_camera_optical": null
+}

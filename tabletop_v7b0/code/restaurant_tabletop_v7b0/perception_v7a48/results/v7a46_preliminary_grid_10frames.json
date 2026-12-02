@@ -1,0 +1,482 @@
+[
+  {
+    "pixel_xy": [
+      165,
+      190
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.253
+  },
+  {
+    "pixel_xy": [
+      185,
+      190
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.225
+  },
+  {
+    "pixel_xy": [
+      205,
+      190
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.206
+  },
+  {
+    "pixel_xy": [
+      225,
+      190
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.198
+  },
+  {
+    "pixel_xy": [
+      245,
+      190
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.203
+  },
+  {
+    "pixel_xy": [
+      265,
+      190
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.222
+  },
+  {
+    "pixel_xy": [
+      285,
+      190
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.251
+  },
+  {
+    "pixel_xy": [
+      305,
+      190
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.287
+  },
+  {
+    "pixel_xy": [
+      325,
+      190
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.329
+  },
+  {
+    "pixel_xy": [
+      345,
+      190
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.375
+  },
+  {
+    "pixel_xy": [
+      365,
+      190
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.424
+  },
+  {
+    "pixel_xy": [
+      385,
+      190
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.475
+  },
+  {
+    "pixel_xy": [
+      165,
+      200
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.168
+  },
+  {
+    "pixel_xy": [
+      185,
+      200
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.133
+  },
+  {
+    "pixel_xy": [
+      205,
+      200
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.107
+  },
+  {
+    "pixel_xy": [
+      225,
+      200
+    ],
+    "fraction": 1.0,
+    "distance_m": 0.098
+  },
+  {
+    "pixel_xy": [
+      245,
+      200
+    ],
+    "fraction": 0.9,
+    "distance_m": 0.111
+  },
+  {
+    "pixel_xy": [
+      265,
+      200
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.14
+  },
+  {
+    "pixel_xy": [
+      285,
+      200
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.178
+  },
+  {
+    "pixel_xy": [
+      305,
+      200
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.221
+  },
+  {
+    "pixel_xy": [
+      325,
+      200
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.267
+  },
+  {
+    "pixel_xy": [
+      345,
+      200
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.314
+  },
+  {
+    "pixel_xy": [
+      365,
+      200
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.363
+  },
+  {
+    "pixel_xy": [
+      385,
+      200
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.413
+  },
+  {
+    "pixel_xy": [
+      165,
+      210
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.117
+  },
+  {
+    "pixel_xy": [
+      185,
+      210
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.075
+  },
+  {
+    "pixel_xy": [
+      205,
+      210
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.034
+  },
+  {
+    "pixel_xy": [
+      225,
+      210
+    ],
+    "fraction": 1.0,
+    "distance_m": 0.02
+  },
+  {
+    "pixel_xy": [
+      245,
+      210
+    ],
+    "fraction": 1.0,
+    "distance_m": 0.059
+  },
+  {
+    "pixel_xy": [
+      265,
+      210
+    ],
+    "fraction": 1.0,
+    "distance_m": 0.102
+  },
+  {
+    "pixel_xy": [
+      285,
+      210
+    ],
+    "fraction": 0.8,
+    "distance_m": 0.147
+  },
+  {
+    "pixel_xy": [
+      305,
+      210
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.192
+  },
+  {
+    "pixel_xy": [
+      325,
+      210
+    ],
+    "fraction": 0.1,
+    "distance_m": 0.237
+  },
+  {
+    "pixel_xy": [
+      345,
+      210
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.284
+  },
+  {
+    "pixel_xy": [
+      365,
+      210
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.33
+  },
+  {
+    "pixel_xy": [
+      385,
+      210
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.378
+  },
+  {
+    "pixel_xy": [
+      165,
+      220
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.112
+  },
+  {
+    "pixel_xy": [
+      185,
+      220
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.08
+  },
+  {
+    "pixel_xy": [
+      205,
+      220
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.058
+  },
+  {
+    "pixel_xy": [
+      225,
+      220
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.06
+  },
+  {
+    "pixel_xy": [
+      245,
+      220
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.084
+  },
+  {
+    "pixel_xy": [
+      265,
+      220
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.118
+  },
+  {
+    "pixel_xy": [
+      285,
+      220
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.156
+  },
+  {
+    "pixel_xy": [
+      305,
+      220
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.195
+  },
+  {
+    "pixel_xy": [
+      325,
+      220
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.236
+  },
+  {
+    "pixel_xy": [
+      345,
+      220
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.278
+  },
+  {
+    "pixel_xy": [
+      365,
+      220
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.32
+  },
+  {
+    "pixel_xy": [
+      385,
+      220
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.363
+  },
+  {
+    "pixel_xy": [
+      165,
+      230
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.141
+  },
+  {
+    "pixel_xy": [
+      185,
+      230
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.124
+  },
+  {
+    "pixel_xy": [
+      205,
+      230
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.116
+  },
+  {
+    "pixel_xy": [
+      225,
+      230
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.12
+  },
+  {
+    "pixel_xy": [
+      245,
+      230
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.135
+  },
+  {
+    "pixel_xy": [
+      265,
+      230
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.158
+  },
+  {
+    "pixel_xy": [
+      285,
+      230
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.186
+  },
+  {
+    "pixel_xy": [
+      305,
+      230
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.218
+  },
+  {
+    "pixel_xy": [
+      325,
+      230
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.252
+  },
+  {
+    "pixel_xy": [
+      345,
+      230
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.288
+  },
+  {
+    "pixel_xy": [
+      365,
+      230
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.325
+  },
+  {
+    "pixel_xy": [
+      385,
+      230
+    ],
+    "fraction": 0.0,
+    "distance_m": 0.363
+  }
+]

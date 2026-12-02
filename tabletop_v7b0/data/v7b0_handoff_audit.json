@@ -1,0 +1,125 @@
+{
+  "schema": "restaurant_v7b0_read_only_handoff",
+  "source": "/home/chiew/Downloads/restaurant_tabletop_v7b0/validation_data/v7a48",
+  "calibration_sha256": {
+    "config/floor_v7a46_new.json": "57e32fc9c350dc91ba980ce03cfa7418c6627f105fd45d2071c88a63594698c6",
+    "config/empty_table_v7a46_new.json": "4145e4685a5fe49ce868a68801b86309064e4f1566d906ff639ac8d9da8ffe67",
+    "config/operator_table_anchor_v7a46_new.json": "37ec98501175d7830012737fde659f7e911fb32437c09f97346f7426f04a95fb",
+    "config/third_probe_v7a48_robust.json": "b3238ccf2216fc432f797b9635df3174f58175786846a2c3ae2a85cdc522237f"
+  },
+  "camera_frame_ids": [
+    "camera_color_optical_frame"
+  ],
+  "v7a48_challenge_pass": true,
+  "v7b0_robot_integration_ready": false,
+  "robot_transform_known": false,
+  "robot_arm_safe": false,
+  "runs": {
+    "empty": {
+      "scenario": "empty",
+      "ticks": 35,
+      "paired": 34,
+      "pair_fraction": 0.9714,
+      "probe_evaluated": 34,
+      "probe_evaluation_coverage": 1.0,
+      "probe_accepted": 33,
+      "probe_rejected": 1,
+      "probe_not_evaluated": 0,
+      "acceptance_rate_evaluated": 0.9706,
+      "stable_candidate_frames": 31,
+      "stable_candidate_jumps_gt_5cm": 0,
+      "median_rgb_depth_stamp_gap_ms": 0.0,
+      "median_fitted_table_height_m": 0.7582,
+      "frame_ids": [
+        "camera_color_optical_frame"
+      ],
+      "anchor_match_missing": 0,
+      "probe_reasons": {
+        "PROBE_PASSES_CURRENT_GEOMETRY_ONLY": 33,
+        "PROBE_FAILS_CURRENT_CLEARANCE": 1
+      },
+      "assumption": "Vision-only geometric eligibility. Not semantic object recognition or arm safety."
+    },
+    "opaque-on-point": {
+      "scenario": "opaque-on-point",
+      "ticks": 35,
+      "paired": 34,
+      "pair_fraction": 0.9714,
+      "probe_evaluated": 33,
+      "probe_evaluation_coverage": 0.9706,
+      "probe_accepted": 0,
+      "probe_rejected": 33,
+      "probe_not_evaluated": 1,
+      "acceptance_rate_evaluated": 0.0,
+      "stable_candidate_frames": 23,
+      "stable_candidate_jumps_gt_5cm": 0,
+      "median_rgb_depth_stamp_gap_ms": 0.0,
+      "median_fitted_table_height_m": 0.7589,
+      "frame_ids": [
+        "camera_color_optical_frame"
+      ],
+      "anchor_match_missing": 0,
+      "probe_reasons": {
+        "PROBE_FAILS_CURRENT_CLEARANCE": 4,
+        "NO_GEOMETRIC_SUPPORT_SURFACE": 1,
+        "PROBE_NOT_ON_CURRENT_OBSERVED_SUPPORT": 29
+      },
+      "assumption": "Vision-only geometric eligibility. Not semantic object recognition or arm safety."
+    },
+    "transparent-on-point": {
+      "scenario": "transparent-on-point",
+      "ticks": 35,
+      "paired": 34,
+      "pair_fraction": 0.9714,
+      "probe_evaluated": 34,
+      "probe_evaluation_coverage": 1.0,
+      "probe_accepted": 0,
+      "probe_rejected": 34,
+      "probe_not_evaluated": 0,
+      "acceptance_rate_evaluated": 0.0,
+      "stable_candidate_frames": 28,
+      "stable_candidate_jumps_gt_5cm": 1,
+      "median_rgb_depth_stamp_gap_ms": 0.0,
+      "median_fitted_table_height_m": 0.7589,
+      "frame_ids": [
+        "camera_color_optical_frame"
+      ],
+      "anchor_match_missing": 0,
+      "probe_reasons": {
+        "PROBE_NOT_ON_CURRENT_OBSERVED_SUPPORT": 34
+      },
+      "assumption": "Vision-only geometric eligibility. Not semantic object recognition or arm safety."
+    },
+    "restored": {
+      "scenario": "restored",
+      "ticks": 35,
+      "paired": 34,
+      "pair_fraction": 0.9714,
+      "probe_evaluated": 34,
+      "probe_evaluation_coverage": 1.0,
+      "probe_accepted": 34,
+      "probe_rejected": 0,
+      "probe_not_evaluated": 0,
+      "acceptance_rate_evaluated": 1.0,
+      "stable_candidate_frames": 31,
+      "stable_candidate_jumps_gt_5cm": 0,
+      "median_rgb_depth_stamp_gap_ms": 0.0,
+      "median_fitted_table_height_m": 0.7581,
+      "frame_ids": [
+        "camera_color_optical_frame"
+      ],
+      "anchor_match_missing": 0,
+      "probe_reasons": {
+        "PROBE_PASSES_CURRENT_GEOMETRY_ONLY": 34
+      },
+      "assumption": "Vision-only geometric eligibility. Not semantic object recognition or arm safety."
+    }
+  },
+  "limitations": [
+    "All successful conditions are from a stationary camera and a specific table.",
+    "Bottle rejection may follow loss of observed support instead of object classification.",
+    "The saved table bbox is not verified full physical tabletop boundary.",
+    "No measured base-to-camera extrinsics, TF verification, workspace reachability or collision checking.",
+    "Exported points are camera_color_optical_frame observations only, NEVER arm targets."
+  ]
+}

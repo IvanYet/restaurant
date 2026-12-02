@@ -1,0 +1,304 @@
+{
+  "schema": "v7a48_third_point_replacement_live_audit",
+  "cases": {
+    "empty": {
+      "schema": "restaurant_v7a45_robustness_audit",
+      "run": "results/v7a48_empty_01",
+      "scenario": "empty",
+      "assessment": "PASS_FULL_RUN_EMPTY_PROBE",
+      "processing_intervals": 35,
+      "paired_fraction": 0.9714,
+      "transition_window_is_diagnostic_not_safety_exemption": true,
+      "transition_frames_excluded_from_settled_report": 5,
+      "full_run": {
+        "paired_frames": 34,
+        "evaluated_frames": 34,
+        "evaluation_coverage": 1.0,
+        "accepted": 33,
+        "rejected": 1,
+        "accepted_fraction": 0.9706,
+        "rejected_fraction": 0.0294,
+        "probe_reasons": {
+          "PROBE_PASSES_CURRENT_GEOMETRY_ONLY": 33,
+          "PROBE_FAILS_CURRENT_CLEARANCE": 1
+        },
+        "placement_status": {
+          "FREE_PATCH_CANDIDATE_UNVERIFIED": 34
+        },
+        "no_anchor_match": 0,
+        "strong_rgb_local_change_frames": 0,
+        "weak_rgb20_local_change_frames": 0
+      },
+      "first_n_paired_frames": {
+        "paired_frames": 5,
+        "evaluated_frames": 5,
+        "evaluation_coverage": 1.0,
+        "accepted": 5,
+        "rejected": 0,
+        "accepted_fraction": 1.0,
+        "rejected_fraction": 0.0,
+        "probe_reasons": {
+          "PROBE_PASSES_CURRENT_GEOMETRY_ONLY": 5
+        },
+        "placement_status": {
+          "FREE_PATCH_CANDIDATE_UNVERIFIED": 5
+        },
+        "no_anchor_match": 0,
+        "strong_rgb_local_change_frames": 0,
+        "weak_rgb20_local_change_frames": 0
+      },
+      "settled_paired_frames": {
+        "paired_frames": 29,
+        "evaluated_frames": 29,
+        "evaluation_coverage": 1.0,
+        "accepted": 28,
+        "rejected": 1,
+        "accepted_fraction": 0.9655,
+        "rejected_fraction": 0.0345,
+        "probe_reasons": {
+          "PROBE_PASSES_CURRENT_GEOMETRY_ONLY": 28,
+          "PROBE_FAILS_CURRENT_CLEARANCE": 1
+        },
+        "placement_status": {
+          "FREE_PATCH_CANDIDATE_UNVERIFIED": 29
+        },
+        "no_anchor_match": 0,
+        "strong_rgb_local_change_frames": 0,
+        "weak_rgb20_local_change_frames": 0
+      },
+      "transparent_object_recognition_verified": false,
+      "operator_hand_presence_not_automatically_recognized": true,
+      "independent_physical_object_position_unverified": true,
+      "camera_frame_only": true,
+      "manipulation_ready": false,
+      "arm_safe": false,
+      "navigation_ready": false
+    },
+    "opaque-on-point": {
+      "schema": "restaurant_v7a45_robustness_audit",
+      "run": "results/v7a48_opaque-on-point_01",
+      "scenario": "opaque-on-point",
+      "assessment": "PASS_CONSERVATIVE_PROBE_REJECTION_NOT_OBJECT_RECOGNITION",
+      "processing_intervals": 35,
+      "paired_fraction": 0.9714,
+      "transition_window_is_diagnostic_not_safety_exemption": true,
+      "transition_frames_excluded_from_settled_report": 5,
+      "full_run": {
+        "paired_frames": 34,
+        "evaluated_frames": 33,
+        "evaluation_coverage": 0.9706,
+        "accepted": 0,
+        "rejected": 33,
+        "accepted_fraction": 0.0,
+        "rejected_fraction": 1.0,
+        "probe_reasons": {
+          "PROBE_FAILS_CURRENT_CLEARANCE": 4,
+          "NO_GEOMETRIC_SUPPORT_SURFACE": 1,
+          "PROBE_NOT_ON_CURRENT_OBSERVED_SUPPORT": 29
+        },
+        "placement_status": {
+          "FREE_PATCH_CANDIDATE_UNVERIFIED": 29,
+          "NO_SAFE_CANDIDATE": 5
+        },
+        "no_anchor_match": 0,
+        "strong_rgb_local_change_frames": 34,
+        "weak_rgb20_local_change_frames": 34
+      },
+      "first_n_paired_frames": {
+        "paired_frames": 5,
+        "evaluated_frames": 4,
+        "evaluation_coverage": 0.8,
+        "accepted": 0,
+        "rejected": 4,
+        "accepted_fraction": 0.0,
+        "rejected_fraction": 1.0,
+        "probe_reasons": {
+          "PROBE_FAILS_CURRENT_CLEARANCE": 4,
+          "NO_GEOMETRIC_SUPPORT_SURFACE": 1
+        },
+        "placement_status": {
+          "FREE_PATCH_CANDIDATE_UNVERIFIED": 3,
+          "NO_SAFE_CANDIDATE": 2
+        },
+        "no_anchor_match": 0,
+        "strong_rgb_local_change_frames": 5,
+        "weak_rgb20_local_change_frames": 5
+      },
+      "settled_paired_frames": {
+        "paired_frames": 29,
+        "evaluated_frames": 29,
+        "evaluation_coverage": 1.0,
+        "accepted": 0,
+        "rejected": 29,
+        "accepted_fraction": 0.0,
+        "rejected_fraction": 1.0,
+        "probe_reasons": {
+          "PROBE_NOT_ON_CURRENT_OBSERVED_SUPPORT": 29
+        },
+        "placement_status": {
+          "NO_SAFE_CANDIDATE": 3,
+          "FREE_PATCH_CANDIDATE_UNVERIFIED": 26
+        },
+        "no_anchor_match": 0,
+        "strong_rgb_local_change_frames": 29,
+        "weak_rgb20_local_change_frames": 29
+      },
+      "transparent_object_recognition_verified": false,
+      "operator_hand_presence_not_automatically_recognized": true,
+      "independent_physical_object_position_unverified": true,
+      "camera_frame_only": true,
+      "manipulation_ready": false,
+      "arm_safe": false,
+      "navigation_ready": false
+    },
+    "transparent-on-point": {
+      "schema": "restaurant_v7a45_robustness_audit",
+      "run": "results/v7a48_transparent-on-point_01",
+      "scenario": "transparent-on-point",
+      "assessment": "PASS_CONSERVATIVE_PROBE_REJECTION_NOT_OBJECT_RECOGNITION",
+      "processing_intervals": 35,
+      "paired_fraction": 0.9714,
+      "transition_window_is_diagnostic_not_safety_exemption": true,
+      "transition_frames_excluded_from_settled_report": 5,
+      "full_run": {
+        "paired_frames": 34,
+        "evaluated_frames": 34,
+        "evaluation_coverage": 1.0,
+        "accepted": 0,
+        "rejected": 34,
+        "accepted_fraction": 0.0,
+        "rejected_fraction": 1.0,
+        "probe_reasons": {
+          "PROBE_NOT_ON_CURRENT_OBSERVED_SUPPORT": 34
+        },
+        "placement_status": {
+          "FREE_PATCH_CANDIDATE_UNVERIFIED": 34
+        },
+        "no_anchor_match": 0,
+        "strong_rgb_local_change_frames": 34,
+        "weak_rgb20_local_change_frames": 34
+      },
+      "first_n_paired_frames": {
+        "paired_frames": 5,
+        "evaluated_frames": 5,
+        "evaluation_coverage": 1.0,
+        "accepted": 0,
+        "rejected": 5,
+        "accepted_fraction": 0.0,
+        "rejected_fraction": 1.0,
+        "probe_reasons": {
+          "PROBE_NOT_ON_CURRENT_OBSERVED_SUPPORT": 5
+        },
+        "placement_status": {
+          "FREE_PATCH_CANDIDATE_UNVERIFIED": 5
+        },
+        "no_anchor_match": 0,
+        "strong_rgb_local_change_frames": 5,
+        "weak_rgb20_local_change_frames": 5
+      },
+      "settled_paired_frames": {
+        "paired_frames": 29,
+        "evaluated_frames": 29,
+        "evaluation_coverage": 1.0,
+        "accepted": 0,
+        "rejected": 29,
+        "accepted_fraction": 0.0,
+        "rejected_fraction": 1.0,
+        "probe_reasons": {
+          "PROBE_NOT_ON_CURRENT_OBSERVED_SUPPORT": 29
+        },
+        "placement_status": {
+          "FREE_PATCH_CANDIDATE_UNVERIFIED": 29
+        },
+        "no_anchor_match": 0,
+        "strong_rgb_local_change_frames": 29,
+        "weak_rgb20_local_change_frames": 29
+      },
+      "transparent_object_recognition_verified": false,
+      "operator_hand_presence_not_automatically_recognized": true,
+      "independent_physical_object_position_unverified": true,
+      "camera_frame_only": true,
+      "manipulation_ready": false,
+      "arm_safe": false,
+      "navigation_ready": false
+    },
+    "restored": {
+      "schema": "restaurant_v7a45_robustness_audit",
+      "run": "results/v7a48_restored_01",
+      "scenario": "restored",
+      "assessment": "PASS_FULL_RUN_EMPTY_PROBE",
+      "processing_intervals": 35,
+      "paired_fraction": 0.9714,
+      "transition_window_is_diagnostic_not_safety_exemption": true,
+      "transition_frames_excluded_from_settled_report": 5,
+      "full_run": {
+        "paired_frames": 34,
+        "evaluated_frames": 34,
+        "evaluation_coverage": 1.0,
+        "accepted": 34,
+        "rejected": 0,
+        "accepted_fraction": 1.0,
+        "rejected_fraction": 0.0,
+        "probe_reasons": {
+          "PROBE_PASSES_CURRENT_GEOMETRY_ONLY": 34
+        },
+        "placement_status": {
+          "FREE_PATCH_CANDIDATE_UNVERIFIED": 34
+        },
+        "no_anchor_match": 0,
+        "strong_rgb_local_change_frames": 0,
+        "weak_rgb20_local_change_frames": 0
+      },
+      "first_n_paired_frames": {
+        "paired_frames": 5,
+        "evaluated_frames": 5,
+        "evaluation_coverage": 1.0,
+        "accepted": 5,
+        "rejected": 0,
+        "accepted_fraction": 1.0,
+        "rejected_fraction": 0.0,
+        "probe_reasons": {
+          "PROBE_PASSES_CURRENT_GEOMETRY_ONLY": 5
+        },
+        "placement_status": {
+          "FREE_PATCH_CANDIDATE_UNVERIFIED": 5
+        },
+        "no_anchor_match": 0,
+        "strong_rgb_local_change_frames": 0,
+        "weak_rgb20_local_change_frames": 0
+      },
+      "settled_paired_frames": {
+        "paired_frames": 29,
+        "evaluated_frames": 29,
+        "evaluation_coverage": 1.0,
+        "accepted": 29,
+        "rejected": 0,
+        "accepted_fraction": 1.0,
+        "rejected_fraction": 0.0,
+        "probe_reasons": {
+          "PROBE_PASSES_CURRENT_GEOMETRY_ONLY": 29
+        },
+        "placement_status": {
+          "FREE_PATCH_CANDIDATE_UNVERIFIED": 29
+        },
+        "no_anchor_match": 0,
+        "strong_rgb_local_change_frames": 0,
+        "weak_rgb20_local_change_frames": 0
+      },
+      "transparent_object_recognition_verified": false,
+      "operator_hand_presence_not_automatically_recognized": true,
+      "independent_physical_object_position_unverified": true,
+      "camera_frame_only": true,
+      "manipulation_ready": false,
+      "arm_safe": false,
+      "navigation_ready": false
+    }
+  },
+  "all_passed": true,
+  "caveats": [
+    "No arm safety or robot frame validation",
+    "Transparent bottle rejected != transparent object reliably recognized"
+  ],
+  "read_only": true,
+  "placement_ready": false
+}

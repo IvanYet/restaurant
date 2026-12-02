@@ -1,0 +1,31 @@
+{
+  "schema": "restaurant_v7a43_reference_probe",
+  "reference_point_camera_m": [
+    -0.2064,
+    -0.0684,
+    0.8355
+  ],
+  "reference_pixel_xy": [
+    224,
+    214
+  ],
+  "camera": {
+    "width": 640,
+    "height": 480,
+    "fx": 386.2225341796875,
+    "fy": 385.6445617675781,
+    "cx": 319.9427490234375,
+    "cy": 245.24534606933594,
+    "frame_id": "camera_color_optical_frame"
+  },
+  "floor_reference_sha256": "57e32fc9c350dc91ba980ce03cfa7418c6627f105fd45d2071c88a63594698c6",
+  "rgb_reference_meta_sha256": "4145e4685a5fe49ce868a68801b86309064e4f1566d906ff639ac8d9da8ffe67",
+  "table_anchor_sha256": "37ec98501175d7830012737fde659f7e911fb32437c09f97346f7426f04a95fb",
+  "empty_recording_stable_frames": 31,
+  "max_empty_reference_point_spread_m": 0.015,
+  "operator_target_placement_required": true,
+  "stationary_camera_only": true,
+  "vision_only": true,
+  "arm_safe": false,
+  "placement_ready": false
+}

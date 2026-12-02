@@ -1,0 +1,450 @@
+{
+  "schema": "v7a47_fixed_view_sampled_coverage",
+  "status": "PROVISIONAL_GRID_AUDIT_NOT_PLACEMENT_READY",
+  "camera_fixed_required": true,
+  "only_empty_table_frames": true,
+  "all_supported_frames_operator_assumed_empty": true,
+  "not_robot_reachable": true,
+  "not_complete_table_boundary": true,
+  "not_physical_safety_coverage": true,
+  "not_transparent_object_validation": true,
+  "table_anchor_bbox_pixels": [
+    120,
+    180,
+    428,
+    260
+  ],
+  "known_points_pixels": [
+    [
+      224,
+      214
+    ],
+    [
+      269,
+      214
+    ]
+  ],
+  "known_points_camera_m": [
+    [
+      -0.2064,
+      -0.0684,
+      0.8355
+    ],
+    [
+      -0.11125,
+      -0.06834,
+      0.84345
+    ]
+  ],
+  "sample_count": 21,
+  "sampled_points_passing_90pct": 8,
+  "candidate_third_points_separated_11cm": 3,
+  "recommended_third_point": {
+    "pixel_xy": [
+      348,
+      210
+    ],
+    "point_camera_m": [
+      0.06471,
+      -0.08141,
+      0.89072
+    ],
+    "sample_frames": 10,
+    "accepted_frames": 9,
+    "accepted_fraction": 0.9,
+    "min_separation_m": 0.1827,
+    "rejection_reasons": [
+      "PROBE_FAILS_CURRENT_CLEARANCE"
+    ],
+    "passes_90pct_empty_test": true
+  },
+  "sampled_point_results": [
+    {
+      "pixel_xy": [
+        168,
+        200
+      ],
+      "point_camera_m": [
+        -0.36169,
+        -0.10787,
+        0.91939
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 0,
+      "accepted_fraction": 0.0,
+      "min_separation_m": 0.1809,
+      "rejection_reasons": [
+        "PROBE_FAILS_CURRENT_CLEARANCE"
+      ],
+      "passes_90pct_empty_test": false
+    },
+    {
+      "pixel_xy": [
+        188,
+        200
+      ],
+      "point_camera_m": [
+        -0.31597,
+        -0.10851,
+        0.92489
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 10,
+      "accepted_fraction": 1.0,
+      "min_separation_m": 0.147,
+      "rejection_reasons": [],
+      "passes_90pct_empty_test": true
+    },
+    {
+      "pixel_xy": [
+        228,
+        200
+      ],
+      "point_camera_m": [
+        -0.22285,
+        -0.10983,
+        0.93611
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 10,
+      "accepted_fraction": 1.0,
+      "min_separation_m": 0.11,
+      "rejection_reasons": [],
+      "passes_90pct_empty_test": true
+    },
+    {
+      "pixel_xy": [
+        268,
+        200
+      ],
+      "point_camera_m": [
+        -0.12744,
+        -0.11118,
+        0.94761
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 0,
+      "accepted_fraction": 0.0,
+      "min_separation_m": 0.1138,
+      "rejection_reasons": [
+        "PROBE_FAILS_CURRENT_CLEARANCE"
+      ],
+      "passes_90pct_empty_test": false
+    },
+    {
+      "pixel_xy": [
+        308,
+        200
+      ],
+      "point_camera_m": [
+        -0.02967,
+        -0.11256,
+        0.95939
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 0,
+      "accepted_fraction": 0.0,
+      "min_separation_m": 0.1485,
+      "rejection_reasons": [
+        "PROBE_FAILS_CURRENT_CLEARANCE",
+        "PROBE_NOT_ON_CURRENT_OBSERVED_SUPPORT"
+      ],
+      "passes_90pct_empty_test": false
+    },
+    {
+      "pixel_xy": [
+        348,
+        200
+      ],
+      "point_camera_m": [
+        0.07057,
+        -0.11398,
+        0.97147
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 0,
+      "accepted_fraction": 0.0,
+      "min_separation_m": 0.227,
+      "rejection_reasons": [
+        "PROBE_FAILS_CURRENT_CLEARANCE"
+      ],
+      "passes_90pct_empty_test": false
+    },
+    {
+      "pixel_xy": [
+        368,
+        200
+      ],
+      "point_camera_m": [
+        0.12164,
+        -0.1147,
+        0.97762
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 0,
+      "accepted_fraction": 0.0,
+      "min_separation_m": 0.2727,
+      "rejection_reasons": [
+        "PROBE_FAILS_CURRENT_CLEARANCE"
+      ],
+      "passes_90pct_empty_test": false
+    },
+    {
+      "pixel_xy": [
+        168,
+        210
+      ],
+      "point_camera_m": [
+        -0.33311,
+        -0.07739,
+        0.84674
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 0,
+      "accepted_fraction": 0.0,
+      "min_separation_m": 0.1275,
+      "rejection_reasons": [
+        "PROBE_FAILS_CURRENT_CLEARANCE"
+      ],
+      "passes_90pct_empty_test": false
+    },
+    {
+      "pixel_xy": [
+        188,
+        210
+      ],
+      "point_camera_m": [
+        -0.29086,
+        -0.07781,
+        0.85141
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 10,
+      "accepted_fraction": 1.0,
+      "min_separation_m": 0.0865,
+      "rejection_reasons": [],
+      "passes_90pct_empty_test": true
+    },
+    {
+      "pixel_xy": [
+        228,
+        210
+      ],
+      "point_camera_m": [
+        -0.20495,
+        -0.07868,
+        0.86091
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 10,
+      "accepted_fraction": 1.0,
+      "min_separation_m": 0.0275,
+      "rejection_reasons": [],
+      "passes_90pct_empty_test": true
+    },
+    {
+      "pixel_xy": [
+        268,
+        210
+      ],
+      "point_camera_m": [
+        -0.11709,
+        -0.07957,
+        0.87062
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 7,
+      "accepted_fraction": 0.7,
+      "min_separation_m": 0.03,
+      "rejection_reasons": [
+        "PROBE_FAILS_CURRENT_CLEARANCE"
+      ],
+      "passes_90pct_empty_test": false
+    },
+    {
+      "pixel_xy": [
+        308,
+        210
+      ],
+      "point_camera_m": [
+        -0.02723,
+        -0.08048,
+        0.88056
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 4,
+      "accepted_fraction": 0.4,
+      "min_separation_m": 0.0926,
+      "rejection_reasons": [
+        "PROBE_FAILS_CURRENT_CLEARANCE"
+      ],
+      "passes_90pct_empty_test": false
+    },
+    {
+      "pixel_xy": [
+        348,
+        210
+      ],
+      "point_camera_m": [
+        0.06471,
+        -0.08141,
+        0.89072
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 9,
+      "accepted_fraction": 0.9,
+      "min_separation_m": 0.1827,
+      "rejection_reasons": [
+        "PROBE_FAILS_CURRENT_CLEARANCE"
+      ],
+      "passes_90pct_empty_test": true
+    },
+    {
+      "pixel_xy": [
+        368,
+        210
+      ],
+      "point_camera_m": [
+        0.11147,
+        -0.08188,
+        0.89589
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 0,
+      "accepted_fraction": 0.0,
+      "min_separation_m": 0.2292,
+      "rejection_reasons": [
+        "PROBE_FAILS_CURRENT_CLEARANCE"
+      ],
+      "passes_90pct_empty_test": false
+    },
+    {
+      "pixel_xy": [
+        168,
+        220
+      ],
+      "point_camera_m": [
+        -0.30872,
+        -0.05137,
+        0.78474
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 0,
+      "accepted_fraction": 0.0,
+      "min_separation_m": 0.1155,
+      "rejection_reasons": [
+        "PROBE_FAILS_CURRENT_CLEARANCE"
+      ],
+      "passes_90pct_empty_test": false
+    },
+    {
+      "pixel_xy": [
+        188,
+        220
+      ],
+      "point_camera_m": [
+        -0.26945,
+        -0.05163,
+        0.78875
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 10,
+      "accepted_fraction": 1.0,
+      "min_separation_m": 0.0803,
+      "rejection_reasons": [],
+      "passes_90pct_empty_test": true
+    },
+    {
+      "pixel_xy": [
+        228,
+        220
+      ],
+      "point_camera_m": [
+        -0.18971,
+        -0.05217,
+        0.79689
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 10,
+      "accepted_fraction": 1.0,
+      "min_separation_m": 0.0451,
+      "rejection_reasons": [],
+      "passes_90pct_empty_test": true
+    },
+    {
+      "pixel_xy": [
+        268,
+        220
+      ],
+      "point_camera_m": [
+        -0.10829,
+        -0.05271,
+        0.80521
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 10,
+      "accepted_fraction": 1.0,
+      "min_separation_m": 0.0414,
+      "rejection_reasons": [],
+      "passes_90pct_empty_test": true
+    },
+    {
+      "pixel_xy": [
+        308,
+        220
+      ],
+      "point_camera_m": [
+        -0.02516,
+        -0.05327,
+        0.8137
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 0,
+      "accepted_fraction": 0.0,
+      "min_separation_m": 0.0923,
+      "rejection_reasons": [
+        "PROBE_FAILS_CURRENT_CLEARANCE"
+      ],
+      "passes_90pct_empty_test": false
+    },
+    {
+      "pixel_xy": [
+        348,
+        220
+      ],
+      "point_camera_m": [
+        0.05974,
+        -0.05383,
+        0.82237
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 0,
+      "accepted_fraction": 0.0,
+      "min_separation_m": 0.1729,
+      "rejection_reasons": [
+        "PROBE_FAILS_CURRENT_CLEARANCE"
+      ],
+      "passes_90pct_empty_test": false
+    },
+    {
+      "pixel_xy": [
+        368,
+        220
+      ],
+      "point_camera_m": [
+        0.10287,
+        -0.05412,
+        0.82677
+      ],
+      "sample_frames": 10,
+      "accepted_frames": 0,
+      "accepted_fraction": 0.0,
+      "min_separation_m": 0.2152,
+      "rejection_reasons": [
+        "PROBE_FAILS_CURRENT_CLEARANCE"
+      ],
+      "passes_90pct_empty_test": false
+    }
+  ],
+  "notes": "Eligibility is geometry+RGB-reference replay only. The grid is coarse; report counts, not a verified safe area percentage."
+}

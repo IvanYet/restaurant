@@ -1,0 +1,33 @@
+{
+  "schema": "restaurant_v7a43_reference_probe",
+  "reference_point_camera_m": [
+    -0.12347,
+    -0.07933,
+    0.86797
+  ],
+  "reference_pixel_xy": [
+    265,
+    210
+  ],
+  "camera": {
+    "width": 640,
+    "height": 480,
+    "fx": 386.2225341796875,
+    "fy": 385.6445617675781,
+    "cx": 319.9427490234375,
+    "cy": 245.24534606933594,
+    "frame_id": "camera_color_optical_frame"
+  },
+  "floor_reference_sha256": "290cec4299b539db476678d7cb159c5d22e9ac27d091c8a609ab77bad41ab648",
+  "rgb_reference_meta_sha256": "cc5aeec7ff61050c2883ede5bc489005b21140b0710097158d239d249b95308c",
+  "table_anchor_sha256": "eb53328dc409e723b01d3410906fdcebb8db500fc566fe083a4bd0c79ab5b54a",
+  "empty_recording_stable_frames": 0,
+  "max_empty_reference_point_spread_m": null,
+  "operator_target_placement_required": true,
+  "stationary_camera_only": true,
+  "vision_only": true,
+  "arm_safe": false,
+  "placement_ready": false,
+  "probe_construction": "CAMERA_RAY_INTERSECTION_WITH_OPERATOR_ANCHORED_TABLE_PLANE",
+  "second_point_validation": "REQUIRES_EMPTY_FRAME_REPLAY_AND_LIVE_BASELINE"
+}

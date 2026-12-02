@@ -1,0 +1,594 @@
+{
+  "schema": "restaurant_v7a44_offline_probe_audit",
+  "rgb_guard_threshold_used_for_placement": 28,
+  "weak20_rgb_counts_are_diagnostics_only": true,
+  "samples_are_first_saved_frames_not_complete_35s_live_runs": true,
+  "arm_safe": false,
+  "placement_ready": false,
+  "conditions": {
+    "empty": {
+      "samples": 10,
+      "probe_evaluated": 10,
+      "probe_eligible": 10,
+      "probe_rejected": 0,
+      "no_safe_candidate_frames": 0,
+      "anchor_matched_frames": 10,
+      "coplanar_footprint_match_frames": 0,
+      "weak20_pixel_count_median": 43.0,
+      "weak20_pixel_count_min": 30,
+      "weak20_pixel_count_max": 48,
+      "frames_with_150plus_weak20_pixels": 0,
+      "standard_rgb_mask_frames_with_40plus_probe_pixels": 0,
+      "frame_details": [
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 40,
+          "raw_rgb28_pixels_in_probe": 2
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 47,
+          "raw_rgb28_pixels_in_probe": 4
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 47,
+          "raw_rgb28_pixels_in_probe": 0
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 40,
+          "raw_rgb28_pixels_in_probe": 2
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 46,
+          "raw_rgb28_pixels_in_probe": 4
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 30,
+          "raw_rgb28_pixels_in_probe": 0
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 40,
+          "raw_rgb28_pixels_in_probe": 1
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 37,
+          "raw_rgb28_pixels_in_probe": 0
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 48,
+          "raw_rgb28_pixels_in_probe": 1
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 46,
+          "raw_rgb28_pixels_in_probe": 1
+        }
+      ]
+    },
+    "opaque": {
+      "samples": 10,
+      "probe_evaluated": 10,
+      "probe_eligible": 0,
+      "probe_rejected": 10,
+      "no_safe_candidate_frames": 0,
+      "anchor_matched_frames": 10,
+      "coplanar_footprint_match_frames": 9,
+      "weak20_pixel_count_median": 1409.0,
+      "weak20_pixel_count_min": 1393,
+      "weak20_pixel_count_max": 1430,
+      "frames_with_150plus_weak20_pixels": 10,
+      "standard_rgb_mask_frames_with_40plus_probe_pixels": 10,
+      "frame_details": [
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 1230,
+          "weak_rgb20_pixels_in_probe": 1406,
+          "raw_rgb28_pixels_in_probe": 1234
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 1228,
+          "weak_rgb20_pixels_in_probe": 1430,
+          "raw_rgb28_pixels_in_probe": 1234
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 1228,
+          "weak_rgb20_pixels_in_probe": 1401,
+          "raw_rgb28_pixels_in_probe": 1227
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 1221,
+          "weak_rgb20_pixels_in_probe": 1393,
+          "raw_rgb28_pixels_in_probe": 1222
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 1226,
+          "weak_rgb20_pixels_in_probe": 1415,
+          "raw_rgb28_pixels_in_probe": 1231
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 1218,
+          "weak_rgb20_pixels_in_probe": 1405,
+          "raw_rgb28_pixels_in_probe": 1222
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 1230,
+          "weak_rgb20_pixels_in_probe": 1415,
+          "raw_rgb28_pixels_in_probe": 1235
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 1222,
+          "weak_rgb20_pixels_in_probe": 1412,
+          "raw_rgb28_pixels_in_probe": 1227
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 1232,
+          "weak_rgb20_pixels_in_probe": 1395,
+          "raw_rgb28_pixels_in_probe": 1236
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 1210,
+          "weak_rgb20_pixels_in_probe": 1427,
+          "raw_rgb28_pixels_in_probe": 1225
+        }
+      ]
+    },
+    "transparent": {
+      "samples": 10,
+      "probe_evaluated": 10,
+      "probe_eligible": 0,
+      "probe_rejected": 10,
+      "no_safe_candidate_frames": 0,
+      "anchor_matched_frames": 10,
+      "coplanar_footprint_match_frames": 10,
+      "weak20_pixel_count_median": 273.5,
+      "weak20_pixel_count_min": 254,
+      "weak20_pixel_count_max": 305,
+      "frames_with_150plus_weak20_pixels": 10,
+      "standard_rgb_mask_frames_with_40plus_probe_pixels": 0,
+      "frame_details": [
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 291,
+          "raw_rgb28_pixels_in_probe": 30
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 305,
+          "raw_rgb28_pixels_in_probe": 37
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 265,
+          "raw_rgb28_pixels_in_probe": 25
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 276,
+          "raw_rgb28_pixels_in_probe": 31
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 265,
+          "raw_rgb28_pixels_in_probe": 27
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 272,
+          "raw_rgb28_pixels_in_probe": 29
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 274,
+          "raw_rgb28_pixels_in_probe": 28
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 273,
+          "raw_rgb28_pixels_in_probe": 25
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 276,
+          "raw_rgb28_pixels_in_probe": 22
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": false,
+          "anchor_methods": [
+            "OVERLAPPING_COPLANAR_FOOTPRINT"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 254,
+          "raw_rgb28_pixels_in_probe": 22
+        }
+      ]
+    },
+    "restored": {
+      "samples": 10,
+      "probe_evaluated": 10,
+      "probe_eligible": 10,
+      "probe_rejected": 0,
+      "no_safe_candidate_frames": 0,
+      "anchor_matched_frames": 10,
+      "coplanar_footprint_match_frames": 0,
+      "weak20_pixel_count_median": 39.5,
+      "weak20_pixel_count_min": 32,
+      "weak20_pixel_count_max": 87,
+      "frames_with_150plus_weak20_pixels": 0,
+      "standard_rgb_mask_frames_with_40plus_probe_pixels": 0,
+      "frame_details": [
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 40,
+          "raw_rgb28_pixels_in_probe": 2
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 87,
+          "raw_rgb28_pixels_in_probe": 18
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 40,
+          "raw_rgb28_pixels_in_probe": 2
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 39,
+          "raw_rgb28_pixels_in_probe": 0
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 42,
+          "raw_rgb28_pixels_in_probe": 2
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 37,
+          "raw_rgb28_pixels_in_probe": 4
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 32,
+          "raw_rgb28_pixels_in_probe": 0
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 37,
+          "raw_rgb28_pixels_in_probe": 1
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 35,
+          "raw_rgb28_pixels_in_probe": 2
+        },
+        {
+          "status": "FREE_PATCH_CANDIDATE_UNVERIFIED",
+          "reason": "SUPPORT_AREA_WITH_VISION_ONLY_CLEARANCE",
+          "anchor_match": "MATCHED",
+          "probe_evaluated": true,
+          "probe_passes": true,
+          "anchor_methods": [
+            "CENTER_AND_BBOX"
+          ],
+          "standard28_mask_pixels_in_probe": 0,
+          "weak_rgb20_pixels_in_probe": 42,
+          "raw_rgb28_pixels_in_probe": 1
+        }
+      ]
+    }
+  }
+}

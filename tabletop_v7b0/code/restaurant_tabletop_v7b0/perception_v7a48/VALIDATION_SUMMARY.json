@@ -1,0 +1,16 @@
+{
+  "version": "v7A.4.3",
+  "purpose": "Diagnostic read-only challenge of an originally clear tabletop placement point",
+  "automated_tests_passed": 165,
+  "saved_real_d455_replay_frames": 30,
+  "saved_frames_per_condition": 10,
+  "replay_conditions": ["empty", "opaque", "transparent"],
+  "previous_v7a42_status_identical_across_replays": true,
+  "previous_v7a42_candidate_point_difference_max_m": 0.0,
+  "probe_eligible_on_saved_empty_frames": "10/10",
+  "new_live_on_point_challenge_verified": false,
+  "stationary_camera_required": true,
+  "placement_ready": false,
+  "arm_safe": false,
+  "navigation_ready": false
+}

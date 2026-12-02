@@ -1,0 +1,4 @@
+numpy
+opencv-python
+# ROS runner: ROS 2 Humble (rclpy, sensor_msgs, std_msgs) and RealSense ROS driver.
+# If you already run v7A.1 in your venv, no additional pip install should be required.

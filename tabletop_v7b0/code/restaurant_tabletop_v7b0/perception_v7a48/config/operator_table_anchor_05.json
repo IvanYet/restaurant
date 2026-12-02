@@ -1,0 +1,44 @@
+{
+  "schema": "restaurant_v7a42_operator_surface_anchor",
+  "operator_selected_support_pixel_xy": [
+    220,
+    210
+  ],
+  "reference_point_camera_m": [
+    -0.2094,
+    -0.08595,
+    0.8774
+  ],
+  "reference_normal_camera": [
+    0.030399,
+    -0.926933,
+    -0.373993
+  ],
+  "reference_height_m": 0.76125,
+  "reference_bbox_xyxy": [
+    124,
+    180,
+    428,
+    256
+  ],
+  "frames_accepted": 10,
+  "frames_seen": 10,
+  "max_accepted_reference_spread_m": 0.026,
+  "camera": {
+    "width": 640,
+    "height": 480,
+    "fx": 386.2225341796875,
+    "fy": 385.6445617675781,
+    "cx": 319.9427490234375,
+    "cy": 245.24534606933594,
+    "frame_id": "camera_color_optical_frame"
+  },
+  "floor_reference_sha256": "290cec4299b539db476678d7cb159c5d22e9ac27d091c8a609ab77bad41ab648",
+  "rgb_reference_sha256": "451466ccfcf4a036d68d8ef31dd9c817ce1ccbe2812b87869265fc7d9db55b3b",
+  "operator_must_verify_table_pixel_on_empty_rgb": true,
+  "fixed_camera_only": true,
+  "not_semantic_table_recognition": true,
+  "placement_ready": false,
+  "arm_safe": false,
+  "nav_ready": false
+}
